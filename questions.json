@@ -1,0 +1,741 @@
+{
+  "heading": "select a topic",
+  "topics": [
+    {
+      "heading": "Sentence, Fragment and Run-on",
+      "questions": [
+        {
+          "questionNo": 1,
+          "question": "Which of these is a complete sentence?",
+          "options": [
+            {
+              "text": "The big brown dog."
+            },
+            {
+              "text": "Ran around the park."
+            },
+            {
+              "text": "The cat chased the mouse."
+            },
+            {
+              "text": "Under the table."
+            }
+          ],
+          "answer": 2,
+          "explanation": "A complete sentence must have a subject (who or what the sentence is about) and a predicate (what the subject is doing). \"The cat\" is the subject, and \"chased the mouse\" is the predicate. This makes it a complete thought and a proper sentence."
+        },
+        {
+          "questionNo": 2,
+          "question": "Which is a sentence fragment?",
+          "options": [
+            {
+              "text": "I love ice cream."
+            },
+            {
+              "text": "The red balloon."
+            },
+            {
+              "text": "She sings beautifully."
+            },
+            {
+              "text": "They went to the park."
+            }
+          ],
+          "answer": 1,
+          "explanation": "A sentence fragment is an incomplete sentence. \"The red balloon\" is just a subject without a predicate. It doesn't tell us what the balloon is doing, so it's not a complete thought."
+        },
+        {
+          "questionNo": 3,
+          "question": "Identify the run-on sentence:",
+          "options": [
+            {
+              "text": "I like apples."
+            },
+            {
+              "text": "The sun is bright it hurts my eyes."
+            },
+            {
+              "text": "We went to the zoo."
+            },
+            {
+              "text": "The flowers are pretty."
+            }
+          ],
+          "answer": 1,
+          "explanation": "A run-on happens when we forget to put full stops (.) or commas (,) between different thoughts. This sentence should be separated into two sentences: \"The sun is bright. It hurts my eyes.\" or \"The sun is bright, so it hurts my eyes.\""
+        }
+      ]
+    },
+    {
+      "heading": "O vs OO words",
+      "questions": [
+        {
+          "questionNo": 4,
+          "question": "In the word \"flood\", how is 'oo' pronounced?",
+          "questionSound":"./assests/sounds/qasounds/flood.mp3",
+          "options": [
+            {
+              "text": "Like in \"moon\"",
+              "sound":"./assests/sounds/qasounds/moon.mp3",
+              "image":"./assests/images/option/1.jpg"
+            },
+            {
+              "text": "Like in \"book\"",
+              "sound":"./assests/sounds/qasounds/book.mp3",
+              "image":"./assests/images/option/2.jpg"
+              
+            },
+            {
+              "text": "Like in \"blood\"",
+              "sound":"./assests/sounds/qasounds/blood.mp3",
+              "image":"./assests/images/option/3.jpg"
+            }
+          ],
+          "answer": 2,
+          "explanation": "The 'oo' in \"flood\" is pronounced with an \"uh\" sound, like in \"blood\"."
+        },
+        {
+          "questionNo": 5,
+          "question": "Look at the image and choose the word:<br><img src='./assests/images/question/spoon.png' width='150px'/>",
+          "options": [
+            {
+              "text": "Spon"
+            },
+            {
+              "text": "Spoon"
+            },
+            {
+              "text": "Spawn"
+            }
+          ],
+          "answer": 1,
+          "explanation": "The correct word is \"spoon.\" A spoon is a tool we use to eat soup or stir things. It has a round part at the end and a long handle."
+        },
+        {
+          "questionNo": 6,
+          "question": "Which word has a different 'o' sound from the others?",
+          "options": [
+            {
+              "text": "hop",
+              "sound":"./assests/sounds/qasounds/hop.mp3",
+              "image":"./assests/images/option/4.jpg"
+            },
+            {
+              "text": "cop",
+              "sound":"./assests/sounds/qasounds/cop.mp3",
+              "image":"./assests/images/option/5.jpg"
+            },
+            {
+              "text": "robe",
+              "sound":"./assests/sounds/qasounds/robe.mp3",
+              "image":"./assests/images/option/6.jpg"
+            }
+          ],
+          "answer": 2,
+          "explanation": "\"Robe\" has a long 'o' sound, while \"hop\" and \"cop\" have an ‘aw’ sound. The silent 'e' at the end of \"robe\" makes the 'o' say its name."
+        }
+      ]
+    },
+    {
+      "heading": "Pronoun (Personal and Possessive)",
+      "questions": [
+        {
+          "questionNo": 7,
+          "question": "Which word is a personal pronoun?",
+          "options": [
+            {
+              "text": "Them"
+            },
+            {
+              "text": "She"
+            },
+            {
+              "text": "Happy"
+            },
+            {
+              "text": "Run"
+            }
+          ],
+          "answer": 1,
+          "explanation": "A personal pronoun is a word that replaces a specific noun (name of a person, place, or thing). \"She\" is a personal pronoun that can replace a female person's name or noun."
+        },
+        {
+          "questionNo": 8,
+          "question": "Which word is not a personal pronoun?",
+          "options": [
+            {
+              "text": "I"
+            },
+            {
+              "text": "We"
+            },
+            {
+              "text": "Your"
+            },
+            {
+              "text": "They"
+            }
+          ],
+          "answer": 2,
+          "explanation": "\"Your\" is a possessive pronoun, not a personal pronoun. Personal pronouns include words like I, you, he, she, it, we, and they, which replace specific nouns in sentences."
+        },
+        {
+          "questionNo": 9,
+          "question": "Choose the correct personal pronoun to complete this sentence: \"_____ are going to the movies.\"",
+          "options": [
+            {
+              "text": "Us"
+            },
+            {
+              "text": "We"
+            },
+            {
+              "text": "Our"
+            },
+            {
+              "text": "Them"
+            }
+          ],
+          "answer": 1,
+          "explanation": "\"We\" is the correct personal pronoun to use as the subject of this sentence. It refers to a group of people including the speaker."
+        },
+        {
+          "questionNo": 10,
+          "question": "Which word is a possessive pronoun?",
+          "options": [
+            {
+              "text": "You"
+            },
+            {
+              "text": "Our"
+            },
+            {
+              "text": "They"
+            },
+            {
+              "text": "He"
+            }
+          ],
+          "answer": 1,
+          "explanation": "\"Our\" is a possessive pronoun that shows ownership by a group including the speaker. It can stand alone in a sentence to show possession."
+        }
+      ]
+    },
+    {
+      "heading": "Pronoun (Reflexive)",
+      "questions": [
+        {
+          "questionNo": 11,
+          "question": "Which word in this sentence is a reflexive pronoun?<br> \"I made the cake myself.\"",
+          "options": [
+            {
+              "text": "I"
+            },
+            {
+              "text": "made"
+            },
+            {
+              "text": "cake"
+            },
+            {
+              "text": "myself"
+            }
+          ],
+          "answer": 3,
+          "explanation": "A reflexive pronoun refers back to the subject of the sentence. In this case, \"myself\" refers back to \"I\", making it the reflexive pronoun."
+        },
+        {
+          "questionNo": 12,
+          "question": "Which sentence uses a reflexive pronoun correctly?",
+          "options": [
+            {
+              "text": "He gave myself a gift."
+            },
+            {
+              "text": "The dog walked itself."
+            },
+            {
+              "text": "We told yourself a story."
+            },
+            {
+              "text": "She helped themself to some cake."
+            }
+          ],
+          "answer": 1,
+          "explanation": "This sentence correctly uses the reflexive pronoun \"itself\" to refer back to the dog, which is the subject of the sentence."
+        },
+        {
+          "questionNo": 13,
+          "question": "What is the reflexive pronoun for \"you\" (singular)?",
+          "options": [
+            {
+              "text": "myself"
+            },
+            {
+              "text": "himself"
+            },
+            {
+              "text": "yourself"
+            },
+            {
+              "text": "themselves"
+            }
+          ],
+          "answer": 2,
+          "explanation": "The reflexive pronoun for \"you\" when referring to one person is \"yourself\". It's used when the subject and object of a sentence are the same person."
+        }
+      ]
+    },
+    {
+      "heading": "Adjectives",
+      "questions": [
+        {
+          "questionNo": 14,
+          "question": "Which word is an adjective in \"The big dog barked\"?",
+          "options": [
+            {
+              "text": "The"
+            },
+            {
+              "text": "big"
+            },
+            {
+              "text": "dog"
+            },
+            {
+              "text": "barked"
+            }
+          ],
+          "answer": 1,
+          "explanation": "\"Big\" is the adjective here. It describes the dog, telling us what kind of dog it is - a large one."
+        },
+        {
+          "questionNo": 15,
+          "question": "What's the adjective in \"The happy children played\"?",
+          "options": [
+            {
+              "text": "happy"
+            },
+            {
+              "text": "The"
+            },
+            {
+              "text": "children"
+            },
+            {
+              "text": "played"
+            }
+          ],
+          "answer": 0,
+          "explanation": "\"Happy\" is the adjective. It tells us how the children feel while they're playing."
+        },
+        {
+          "questionNo": 16,
+          "question": "Which word is an adjective in \"I ate a sweet apple\"?",
+          "options": [
+            {
+              "text": "I"
+            },
+            {
+              "text": "ate"
+            },
+            {
+              "text": "sweet"
+            },
+            {
+              "text": "apple"
+            }
+          ],
+          "answer": 2,
+          "explanation": "\"Sweet\" is the adjective. It describes how the apple tastes."
+        },
+        {
+          "questionNo": 17,
+          "question": "Which is the adjective in \"She has curly hair\"?",
+          "options": [
+            {
+              "text": "She"
+            },
+            {
+              "text": "has"
+            },
+            {
+              "text": "curly"
+            },
+            {
+              "text": "hair"
+            }
+          ],
+          "answer": 2,
+          "explanation": "\"Curly\" is the adjective. It describes what kind of hair she has."
+        }
+      ]
+    },
+    {
+      "heading": "Silent letters (E and K)",
+      "questions": [
+        {
+          "questionNo": 18,
+          "question": "Which word has a silent 'E' at the end?",
+          "options": [
+            {
+              "text": "cat",
+              "sound":"./assests/sounds/qasounds/cat.mp3",
+              "image":"./assests/images/option/13.jpg"
+            },
+            {
+              "text": "dog",
+              "sound":"./assests/sounds/qasounds/dog.mp3",
+              "image":"./assests/images/option/14.jpg"
+            },
+            {
+              "text": "bite",
+              "sound":"./assests/sounds/qasounds/bite.mp3",
+              "image":"./assests/images/option/15.jpg"
+            },
+            {
+              "text": "run",
+              "sound":"./assests/sounds/qasounds/run.mp3",
+              "image":"./assests/images/option/16.jpg"
+            }
+          ],
+          "answer": 2,
+          "explanation": "In the word \"bite,\" the 'E' at the end is silent. It doesn't make a sound, but it changes how we pronounce the 'I' in the middle of the word, making it say its name (long I sound)."
+        },
+        {
+          "questionNo": 19,
+          "question": "In which word is the 'K' silent?",
+          "options": [
+            {
+              "text": "kick",
+              "sound":"./assests/sounds/qasounds/kick.mp3",
+              "image":"./assests/images/option/17.jpg"
+            },
+            {
+              "text": "know",
+              "sound":"./assests/sounds/qasounds/know.mp3",
+              "image":"./assests/images/option/18.jpg"
+            },
+            {
+              "text": "key",
+              "sound":"./assests/sounds/qasounds/key.mp3",
+              "image":"./assests/images/option/19.jpg"
+            },
+            {
+              "text": "king",
+              "sound":"./assests/sounds/qasounds/king.mp3",
+              "image":"./assests/images/option/20.jpg"
+            }
+          ],
+          "answer": 1,
+          "explanation": "In the word \"know,\" the 'K' at the beginning is silent. We don't pronounce it; the word sounds like it starts with the 'N'."
+        },
+        {
+          "questionNo": 20,
+          "question": "Which word has a silent 'K'?",
+          "options": [
+            {
+              "text": "knit",
+              "sound":"./assests/sounds/qasounds/knit.mp3",
+              "image":"./assests/images/option/21.jpg"
+            },
+            {
+              "text": "kite",
+              "sound":"./assests/sounds/qasounds/kite.mp3",
+              "image":"./assests/images/option/22.jpg"
+            },
+            {
+              "text": "keep",
+              "sound":"./assests/sounds/qasounds/keep.mp3",
+              "image":"./assests/images/option/23.jpg"
+            },
+            {
+              "text": "kid",
+              "sound":"./assests/sounds/qasounds/kid.mp3",
+              "image":"./assests/images/option/24.jpg"
+            }
+          ],
+          "answer": 0,
+          "explanation": "In \"knit,\" the 'K' at the beginning is silent. We only pronounce the 'N' sound at the start of the word."
+        }
+      ]
+    },
+    {
+      "heading": "E vs EE words",
+      "questions": [
+        {
+          "questionNo": 21,
+          "question": "How do you say the 'E' in 'me'?",
+          "options": [
+            {
+              "text": "Like the 'E' in 'bed'",
+              "sound":"./assests/sounds/qasounds/bed.mp3",
+              "image":"./assests/images/option/33.jpg"
+            },
+            {
+              "text": "Like the 'EE' in 'sheep'",
+              "sound":"./assests/sounds/qasounds/sheep.mp3",
+              "image":"./assests/images/option/34.jpg"
+            }
+          ],
+          "answer": 1,
+          "explanation": "In 'me', the 'E' makes a long 'E' sound, just like the 'EE' in 'sheep'. It's the sound you make when you say the letter 'E'."
+        },
+        {
+          "questionNo": 22,
+          "question": "Fill in the blank: I like to ___ books about animals.",
+          "options": [
+            {
+              "text": "red"
+            },
+            {
+              "text": "reed"
+            },
+            {
+              "text": "read"
+            }
+          ],
+          "answer": 2,
+          "explanation": "The correct word is 'read'. In this sentence, 'read' is pronounced with a long 'E' sound, like 'reed'. It means to look at and understand written words."
+        },
+        {
+          "questionNo": 23,
+          "question": "Which word has a different 'E' sound from the others?",
+          "options": [
+            {
+              "text": "team",
+              "sound":"./assests/sounds/qasounds/team.mp3",
+              "image":"./assests/images/option/35.jpg"
+            },
+            {
+              "text": "cream",
+              "sound":"./assests/sounds/qasounds/cream.mp3",
+              "image":"./assests/images/option/36.jpg"
+            },
+            {
+              "text": "them",
+              "sound":"./assests/sounds/qasounds/them.mp3",
+              "image":"./assests/images/option/37.jpg"
+            }
+          ],
+          "answer": 2,
+          "explanation": "'Them' has a short 'E' (like eh) sound, while all the other words (team, cream) have a long 'E' sound made by 'EA'."
+        }
+      ]
+    },
+    {
+      "heading": "Silent letters (B, C, and W)",
+      "questions": [
+        {
+          "questionNo": 24,
+          "question": "Which word has a silent 'B'?",
+          "options": [
+            {
+              "text": "bat",
+              "sound":"./assests/sounds/qasounds/bat.mp3",
+              "image":"./assests/images/option/45.jpg"
+            },
+            {
+              "text": "comb",
+              "sound":"./assests/sounds/qasounds/comb.mp3",
+              "image":"./assests/images/option/46.jpg"
+            },
+            {
+              "text": "bubble",
+              "sound":"./assests/sounds/qasounds/bubble.mp3",
+              "image":"./assests/images/option/47.jpg"
+            },
+            {
+              "text": "balloon",
+              "sound":"./assests/sounds/qasounds/balloon.mp3",
+              "image":"./assests/images/option/48.jpg"
+            }
+          ],
+          "answer": 1,
+          "explanation": "In the word 'comb,' the 'B' at the end is silent. We don't pronounce it; the word sounds like it ends with the 'M'."
+        },
+        {
+          "questionNo": 25,
+          "question": "Choose the word where 'W' is silent:",
+          "options": [
+            {
+              "text": "water",
+              "sound":"./assests/sounds/qasounds/water.mp3",
+              "image":"./assests/images/option/49.jpg"
+            },
+            {
+              "text": "write",
+              "sound":"./assests/sounds/qasounds/write.mp3",
+              "image":"./assests/images/option/50.jpg"
+            },
+            {
+              "text": "wall",
+              "sound":"./assests/sounds/qasounds/wall.mp3",
+              "image":"./assests/images/option/51.jpg"
+            },
+            {
+              "text": "window",
+              "sound":"./assests/sounds/qasounds/window.mp3",
+              "image":"./assests/images/option/52.jpg"
+            }
+          ],
+          "answer": 1,
+          "explanation": "In 'write,' the 'W' at the beginning is silent. We don't pronounce it; the word sounds like it starts with the 'R'."
+        },
+        {
+          "questionNo": 26,
+          "question": "Which word has a silent 'B'?",
+          "options": [
+            {
+              "text": "lamb",
+              "sound":"./assests/sounds/qasounds/lamb.mp3",
+              "image":"./assests/images/option/53.jpg"
+            },
+            {
+              "text": "baby",
+              "sound":"./assests/sounds/qasounds/baby.mp3",
+              "image":"./assests/images/option/54.jpg"
+            },
+            {
+              "text": "bike",
+              "sound":"./assests/sounds/qasounds/bike.mp3",
+              "image":"./assests/images/option/55.jpg"
+            },
+            {
+              "text": "ball",
+              "sound":"./assests/sounds/qasounds/ball.mp3",
+              "image":"./assests/images/option/56.jpg"
+            }
+          ],
+          "answer": 0,
+          "explanation": "In 'lamb,' the 'B' at the end is silent. We only pronounce the 'LAM' sound."
+        }
+      ]
+    },
+    {
+      "heading": "Action verb",
+      "questions": [
+        {
+          "questionNo": 27,
+          "question": "In 'She runs in the park,' what's the action verb?",
+          "options": [
+            {
+              "text": "She"
+            },
+            {
+              "text": "runs"
+            },
+            {
+              "text": "in"
+            },
+            {
+              "text": "park"
+            }
+          ],
+          "answer": 1,
+          "explanation": "'Runs' is the action verb. It shows what she is doing - moving fast on her feet."
+        },
+        {
+          "questionNo": 28,
+          "question": "Which word is the action verb in 'The bird flies high'?",
+          "options": [
+            {
+              "text": "The"
+            },
+            {
+              "text": "bird"
+            },
+            {
+              "text": "flies"
+            },
+            {
+              "text": "high"
+            }
+          ],
+          "answer": 2,
+          "explanation": "'Flies' is the action verb. It tells us what the bird is doing - moving through the air."
+        },
+        {
+          "questionNo": 29,
+          "question": "In 'They sing a happy song,' the word 'happy' is an action verb.",
+          "options": [
+            {
+              "text": "True"
+            },
+            {
+              "text": "False"
+            }
+          ],
+          "answer": 1,
+          "explanation": "'Sing' is the action verb. It shows what they are doing - making music with their voices."
+        }
+      ]
+    },
+    {
+      "heading": "Word meanings",
+      "questions": [
+  {
+    "questionNo": 30,
+    "question": "Choose the correct sentence using snuggle.",
+    "options": [
+      { "text": "I like to snuggle under my warm blanket during winter." },
+      { "text": "I like to snuggle my homework after finishing it." },
+      { "text": "I like to snuggle outside in the rain." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 31,
+    "question": "Choose the correct sentence using calm.",
+    "options": [
+      { "text": "The calm waves splashed loudly against the rocks." },
+      { "text": "The lake looked calm and peaceful in the morning." },
+      { "text": "The calm dog barked all night." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 32,
+    "question": "What does peep mean in 'The baby bird made a tiny peep'?",
+    "options": [
+      { "text": "A small, soft sound" },
+      { "text": "A quick, secret look" },
+      { "text": "A sudden movement" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 33,
+    "question": "What does current mean in the sentence: 'My current favourite song is on the radio'?",
+    "options": [
+      { "text": "Something that flows in water" },
+      { "text": "Something from the past" },
+      { "text": "Something happening now" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 34,
+    "question": "Choose the correct sentence using greet.",
+    "options": [
+      { "text": "I will greet my teacher politely every morning." },
+      { "text": "I will greet my lunch because I am hungry." },
+      { "text": "I will greet my homework before doing it." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 35,
+    "question": "What does the word sparkling mean?",
+    "options": [
+      { "text": "Very quiet and dark" },
+      { "text": "Shining or glowing with small bright lights" },
+      { "text": "Covered with dust and dirt" }
+    ],
+    "answer": 1
+  }
+]
+
+    }
+  ]
+}
